@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="CSS/bootstrap.min.css">
+  <script src="js/bootstrap.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Derivadas</title>
+</head>
+
+<body>
+  </head>
+
+  <body>
+
+    <section> <!-- barra de navegación -->
+      <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+        <symbol id="check2" viewBox="0 0 16 16">
+          <path d="M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0z"></path>
+        </symbol>
+        <symbol id="circle-half" viewBox="0 0 16 16">
+          <path d="M8 15A7 7 0 1 0 8 1v14zm0 1A8 8 0 1 1 8 0a8 8 0 0 1 0 16z"></path>
+        </symbol>
+        <symbol id="sun-fill" viewBox="0 0 16 16">
+          <path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"></path>
+        </symbol>
+      </svg>
+
+      <header data-bs-theme="dark">
+        <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#">&copy; Derivadas Pro</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+              <ul class="navbar-nav me-auto mb-2 mb-md-0">
+                <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+                <li class="nav-item" data-bs-toggle="modal" data-bs-target="#ejemplosModalDos"><a class="nav-link" href="#">Reglas</a>
+                <li class="nav-item" data-bs-toggle="modal" data-bs-target="#ejemplosModalTres"><a class="nav-link" href="#">Práctica</a>
+                <li class="nav-item" data-bs-toggle="modal" data-bs-target="#ejemplosModalCuatro"><a class="nav-link" href="#">Ejercicios</a>
+                <li class="nav-item" data-bs-toggle="modal" data-bs-target="#ejemplosModalSeis"><a class="nav-link" href="#">Créditos</a>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </header>
+    </section>
+
+    <main>
+      <div id="myCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="Fotos/vs.png" class="d-block w-100" alt="Explicación">
+
+            <div class="container">
+              <div class="carousel-caption text-start">
+                <h1>¿Qué son las Derivadas?</h1>
+                <p class="opacity-75">La base para aprender todo sobre Derivadas.</p>
+                <button type="button" class="btn btn-primary text-black mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#ejemplosModalUno"><!-- Este boton es para que salga una pestañita las reglas de las Derivadas -->
+                  Saber más&raquo;
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container marketing text-center mt-4 pt-4">
+          <div class="row">
+            <div class="col-lg-4">
+              <div class="rounded-circle bg-secondary mx-auto mb-3" style="width: 140px; height: 140px; border-radius: 50%; overflow: hidden;">
+                <img src="Fotos/leibniz.png" alt="reglas" style="width: 100%; height: 100%; object-fit: cover;">
+              </div>
+              <h2 class="fw-normal">Fórmula y Reglas.</h2>
+              <p>Entiende las formulas y reglas de las derivadas.</p>
+              <button type="button" class="btn btn-secondary text-white mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#ejemplosModalDos"><!-- Este boton es para que salga una pestañita las reglas de las Derivadas -->
+                Ver reglas&raquo;
+              </button>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="rounded-circle bg-secondary mx-auto mb-3" style="width: 140px; height: 140px; border-radius: 50%; overflow: hidden;">
+                <img src="Fotos/newton.png" alt="reglas" style="width: 100%; height: 100%; object-fit: cover;">
+              </div>
+              <h2 class="fw-normal">Práctica</h2>
+              <p>Algunos ejercicios resueltos para que entiendas mejor.</p>
+              <button type="button" class="btn btn-secondary text-white mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#ejemplosModalTres"><!-- Este boton es para que salga una pestañita las reglas de las Derivadas -->
+                Ver ejemplos&raquo;
+              </button>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="rounded-circle bg-light mx-auto mb-3" style="width: 140px; height: 140px; border-radius: 50%; overflow: hidden;">
+                <img src="Fotos/ejercicios.png" alt="reglas" style="width: 100%; height: 100%; object-fit: cover;">
+              </div>
+              <h2 class="fw-normal">Ejercicios</h2>
+              <p>Unos ejercicios para que tu practiques solo.</p>
+              <button type="button" class="btn btn-secondary text-white mt-auto align-self-start" data-bs-toggle="modal" data-bs-target="#ejemplosModalCuatro"><!-- Este boton es para que salga una pestañita las reglas de las Derivadas -->
+                Ver ejercicios&raquo;
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <hr class="featurette-divider my-5">
+
+        <footer class="container"> <!-- ni idea que hace aquí pero si funciona no le muevas -->
+          <p class="float-end">
+            <a href="#" data-bs-toggle="modal" data-bs-target="#ejemplosModalCinco">Respuestas</a> <!-- no me voy a arriesgar a quitar el a -->
+          </p>
+          <p>&copy; 2026 Derivadas Pro · <a href="#" data-bs-toggle="modal" data-bs-target="#ejemplosModalSeis">Créditos</a></p>
+        </footer>
+
+    </main>
+
+    <section> <!-- son todas las ventanitas -->
+
+      <div class="modal fade" id="ejemplosModalUno" tabindex="-1" aria-labelledby="ejemplosModalLabel" aria-hidden="true"> <!-- Este del uso de las derivadas-->
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="ejemplosModalLabel">¿Qué son las Derivadas?</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+              <p><strong> Las derivadas son:</strong></p>
+                <p style="text-ALIGN: justify;">
+                  La medida de cómo cambio una función cuando su variable independiente cambia. Representa la tasa de cambio instantánea o la razón de cambio en un punto específico ademas de ser la pendiente de la recta tangente a una curva en un punto indicado.
+                </p>
+              <div class="alert alert-info" style="text-align: center;">
+                Las derivadas fueron descubiertas por <strong>Newton y Leibniz</strong>.
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="ejemplosModalDos" tabindex="-1" aria-labelledby="ejemplosModalLabel" aria-hidden="true"> <!-- Este es de las reglas de derivación -->
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="ejemplosModalLabel">Formulario de Derivadas Comunes</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+              <p>Aquí tienes un pequeño formulario de Derivadas:</p>
+              <ul>
+                <li><strong>Constante:</strong> Si f(x) = k, entonces f'(x) = 0.</li>
+                <li><strong>Variable:</strong> Si f(x) = x, entonces f'(x) = 1.</li>
+                <li><strong>Constante con variable:</strong> Si f(x) = cx, entonces f'(x) = c.</li>
+                <li><strong>Potencia:</strong> Si f(x) = x<sup>n</sup>, entonces f'(x) = n &middot; x<sup>n-1</sup>.</li>
+                <li><strong>Producto:</strong> Si y= f(x) &middot; g(x) &DoubleRightArrow; y'= f'(x) &middot; g(x) + f(x) &middot; g'(x)</li>
+                <li>
+                  <strong>Cociente:</strong> Si y =
+                  <div style="display: inline-block; vertical-align: middle; text-align: center; font-size: 0.9em;">
+                    <div style="border-bottom: 1px solid black; padding: 0 5px;">f(x)</div>
+                    <div>g(x)</div>
+                  </div>
+                  &DoubleRightArrow; y' =
+                  <div style="display: inline-block; vertical-align: middle; text-align: center; font-size: 0.9em;">
+                    <div style="border-bottom: 1px solid black; padding: 0 5px;">
+                      f'(x) &middot; g(x) &minus; f(x) &middot; g'(x)
+                    </div>
+                    <div>
+                      [g(x)]<sup>2</sup>
+                    </div>
+                  </div>
+                </li>
+                <li><strong>Cadena:</strong> Si h(x)= f(g(x)) &DoubleRightArrow; h'= f'(g(x)) &middot; g'(x)</li>
+              </ul>
+              <div class="alert alert-info">
+                Recuerda que la derivada siempre mide la <strong>razón de cambio</strong>.
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="ejemplosModalTres" tabindex="-1" aria-labelledby="ejemplosModalLabel" aria-hidden="true"> <!-- Este es de los ejemplos de derivadas -->
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="ejemplosModalLabel">Ejemplos de Derivadas Comunes</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+              <p>Aquí hay algunos ejemplos basicos de Derivadas resueltas:</p>
+              <ul>
+                <li><strong>Constante:</strong> Si f(x) = 51, entonces f'(x) = 0.</li>
+                <li><strong>Variable:</strong> Si f(x) = x, entonces f'(x) = 1.</li>
+                <li><strong>Constante con variable:</strong> Si f(x) = 6x, entonces f'(x) = 6.</li>
+                <li><strong>Potencia:</strong> Si f(x) = x<sup>3</sup>, entonces f'(x) = 3x<sup>2</sup>.</li>
+                <li><strong>Producto:</strong> Si y= (x<sup>2</sup>-2x)(4-4x) &DoubleRightArrow; y'= -12x<sup>2</sup>+24x-8</li>
+                <li>
+                  <strong>Cociente:</strong> Si y =
+                  <div style="display: inline-block; vertical-align: middle; text-align: center; font-size: 0.9em;">
+                    <div style="border-bottom: 1px solid black; padding: 0 5px;">f(4)</div>
+                    <div>g(x)</div>
+                  </div>
+                  &DoubleRightArrow; y' =
+                  <div style="display: inline-block; vertical-align: middle; text-align: center; font-size: 0.9em;">
+                    <div style="border-bottom: 1px solid black; padding: 0 5px;">
+                      -4
+                    </div>
+                    <div>
+                      x<sup>2</sup>
+                    </div>
+                  </div>
+                </li>
+                <li><strong>Cadena:</strong> Si h(x)= (x<sup>3</sup>+1)<sup>4</sup> &DoubleRightArrow; h'= 4(x<sup>3</sup>+1)<sup>3</sup> &middot; (3x<sup>2</sup>) = 12x<sup>2</sup>(x<sup>3</sup>+1)<sup>3</sup></li>
+              </ul>
+              <div class="alert alert-info" style="text-align: center;">
+                Estos son ejemplos sencillos lo verdaderamente dificil son derivadas con <strong>razones trigonometricas</strong>.
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="ejemplosModalCuatro" tabindex="-1" aria-labelledby="ejemplosModalLabel" aria-hidden="true"> <!-- Este es de los ejemplos de derivadas -->
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="ejemplosModalLabel">Ejemplos de Derivadas Comunes</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+              <p>Aquí tienes algunos ejercicios basicos de Derivadas:</p>
+              <ul>
+                <li><strong>Constante:</strong> Si f(x) = 45421, entonces f'(x) = ?</li>
+                <li><strong>Variable:</strong> Si f(x) = x, entonces f'(x) = ?</li>
+                <li><strong>Constante con variable:</strong> Si f(x) = 9x, entonces f'(x) = ?</li>
+                <li><strong>Potencia:</strong> Si f(x) = x<sup>4</sup>, entonces f'(x) = ?</li>
+                <li><strong>Producto:</strong> Si y= (x<sup>2</sup>+3x)(7-8x) &DoubleRightArrow; y'= ?</li>
+                <li>
+                  <strong>Cociente:</strong> Si y =
+                  <div style="display: inline-block; vertical-align: middle; text-align: center; font-size: 0.9em;">
+                    <div style="border-bottom: 1px solid black; padding: 0 5px;">f(5x<sup>2</sup>)</div>
+                    <div>g(x+3)</div>
+                  </div>
+                  &DoubleRightArrow; y' =
+                  <div style="display: inline-block; vertical-align: middle; text-align: center; font-size: 0.9em;">
+                    <div style="border-bottom: 1px solid black; padding: 0 5px;">
+                      ?
+                    </div>
+                    <div>
+                      ?
+                    </div>
+                  </div>
+                </li>
+                <li><strong>Cadena:</strong> Si h(x)= (x<sup>2</sup>+5)<sup>2</sup> &DoubleRightArrow; h'= ?</li>
+              </ul>
+              <div class="alert alert-info" style="text-align: center;">
+                Las respuestas estaran en el pie de página. <br><strong>Intentalo, no son tan dificiles</strong>.
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+            <div class="modal fade" id="ejemplosModalCinco" tabindex="-1" aria-labelledby="ejemplosModalLabel" aria-hidden="true"> <!-- Este es de los ejemplos de derivadas -->
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="ejemplosModalLabel">Ejercicios de Derivadas resuelto:</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+              <p>Estos son los resultados de las Derivadas:</p>
+              <ul>
+                <li><strong>Constante:</strong> Si f(x) = 45241, entonces f'(x) = 0.</li>
+                <li><strong>Variable:</strong> Si f(x) = x, entonces f'(x) = 1.</li>
+                <li><strong>Constante con variable:</strong> Si f(x) = 9x, entonces f'(x) = 9.</li>
+                <li><strong>Potencia:</strong> Si f(x) = x<sup>4</sup>, entonces f'(x) = 4x<sup>3</sup>.</li>
+                <li><strong>Producto:</strong> Si y= (x<sup>4</sup>+3x)(7-8x) &DoubleRightArrow; y'= -40x<sup>4</sup>+28x<sup>3</sup>-48x+21</li>
+                <li>
+                  <strong>Cociente:</strong> Si y =
+                  <div style="display: inline-block; vertical-align: middle; text-align: center; font-size: 0.9em;">
+                    <div style="border-bottom: 1px solid black; padding: 0 5px;">f(5x<sup>2</sup>)</div>
+                    <div>g(x+3)</div>
+                  </div>
+                  &DoubleRightArrow; y' =
+                  <div style="display: inline-block; vertical-align: middle; text-align: center; font-size: 0.9em;">
+                    <div style="border-bottom: 1px solid black; padding: 0 5px;">
+                      5x<sup>2</sup>+30x
+                    </div>
+                    <div>
+                      (x+3)<sup>2</sup>
+                    </div>
+                  </div>
+                </li>
+                <li><strong>Cadena:</strong> Si h(x)= (x<sup>2</sup>+5)<sup>2</sup> &DoubleRightArrow; h'= 2(x<sup>2</sup>+5) &middot; (2x) = 4x(x<sup>2</sup>+5)</li>
+              </ul>
+              <div class="alert alert-info" style="text-align: center;">
+                Estos son ejercicios sencillos espero que hayas podido con <strong>todas</strong>.
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="ejemplosModalSeis" tabindex="-1" aria-labelledby="ejemplosModalLabel" aria-hidden="true"> <!-- Este es de los ejemplos de derivadas -->
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="ejemplosModalLabel">Créditos y agradecimientos</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+              <p>Gracias a:</p>
+              <ul>
+                <li><strong>Bootstrap:</strong> Por facilitar la plantilla de la página web.</li>
+                <li><strong>Visual Studio Code:</strong> Por facilitar escribir el código.</li>
+                <li><strong>Lic. Francisco Medina:</strong> Por enseñarme la historia de las <em>Derivadas</em>.</li>
+                <li><strong>Lic. Carlos Chan:</strong> Por enseñarme a <em>Derivar</em>.</li>
+                <br>
+                <li><strong>Fuentes:</strong><br>García N. (2025). Taller de pensamiento variacional 1. Conexión.</li>
+              </ul>
+              <div class="alert alert-info" style="text-align: center;">
+                Un enorme agradecimiento a mi Laptop <strong> Dell Latitude 5400 por aguantar</strong>.
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </section> <!-- son todas las ventanitas-->
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

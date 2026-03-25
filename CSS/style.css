@@ -1,0 +1,22 @@
+.btn-gris{
+    background-color: #e7e7e7;
+    color: black;
+    border: none;
+}
+
+.carousel-item {
+    height: 50vh; /* Ocupa el 80% del alto de la pantalla */
+    min-height: 300px;
+    background-color: #777;
+}
+
+.carousel-item svg, .carousel-item img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+        /* Ajuste para que el texto no quede muy arriba */
+.carousel-caption {
+    bottom: 3rem;
+    z-index: 10;
+}
